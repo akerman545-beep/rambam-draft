@@ -1,0 +1,175 @@
+.elementor-3118 .elementor-element.elementor-element-644e40b{--display:flex;--gap:0px 0px;--row-gap:0px;--column-gap:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-3118 .elementor-element.elementor-element-05cdce8 .jet-form__label{font-family:"Noto Sans Hebrew", Heebo;font-size:13px;font-weight:400;color:var( --e-global-color-dc833f9 );}.elementor-3118 .elementor-element.elementor-element-05cdce8 .jet-form__label, .elementor-3118 .elementor-element.elementor-element-05cdce8 .jet-form__desc{display:flex;justify-content:flex-start;}.elementor-3118 .elementor-element.elementor-element-05cdce8 .jet-form-col{align-items:center;}.elementor-3118 .elementor-element.elementor-element-05cdce8 .jet-form__field:not(.checkradio-field):not(.range-field){font-family:"Noto Sans Hebrew", Heebo;font-weight:400;color:var( --e-global-color-text );padding:12px 12px 12px 12px;border-style:solid;border-color:#CECECE;border-radius:5px 5px 5px 5px;}.elementor-3118 .elementor-element.elementor-element-05cdce8 .jet-form ::-webkit-input-placeholder{color:var( --e-global-color-text );}.elementor-3118 .elementor-element.elementor-element-05cdce8 .jet-form ::-ms-input-placeholder{color:var( --e-global-color-text );}.elementor-3118 .elementor-element.elementor-element-05cdce8 .jet-form ::-moz-placeholder{color:var( --e-global-color-text );}.elementor-3118 .elementor-element.elementor-element-05cdce8 .jet-form :-moz-placeholder{color:var( --e-global-color-text );}.elementor-3118 .elementor-element.elementor-element-05cdce8 .jet-form-repeater__actions{justify-content:flex-start;}.elementor-3118 .elementor-element.elementor-element-05cdce8 .jet-form-repeater__row-remove{align-self:flex-start;}.elementor-3118 .elementor-element.elementor-element-05cdce8 .jet-form__submit{background-color:#25D366;color:var( --e-global-color-dc833f9 );font-family:var( --e-global-typography-primary-font-family ), Heebo;font-weight:var( --e-global-typography-primary-font-weight );padding:16px 16px 16px 16px;margin:20px 0px 0px 0px;border-style:solid;border-width:0px 0px 0px 0px;border-radius:5px 5px 5px 5px;}.elementor-3118 .elementor-element.elementor-element-05cdce8 .jet-form__submit:hover{background-color:#075E54;}.elementor-3118 .elementor-element.elementor-element-05cdce8 .jet-form__submit-wrap{justify-content:stretch;align-items:stretch;}.elementor-3118 .elementor-element.elementor-element-05cdce8 .jet-form-message{font-family:"Noto Sans Hebrew", Heebo;font-weight:400;border-radius:4px 4px 4px 4px;text-align:center;}.elementor-3118 .elementor-element.elementor-element-05cdce8 .jet-form-message--success{background-color:#E8FFEC;}.elementor-3118 .elementor-element.elementor-element-05cdce8 .jet-form-message--error{background-color:#FFEDED;}.elementor-3118 .elementor-element.elementor-element-05cdce8 .jet-form__field-error, .elementor-3118 .elementor-element.elementor-element-05cdce8 .jet-form .jet-engine-file-upload__errors{text-align:left;}@media(max-width:1024px){.elementor-3118 .elementor-element.elementor-element-05cdce8 .jet-form__field:not(.checkradio-field):not(.range-field){padding:12px 12px 12px 12px;}}@media(max-width:767px){.elementor-3118 .elementor-element.elementor-element-05cdce8{width:100%;max-width:100%;}.elementor-3118 .elementor-element.elementor-element-05cdce8 .jet-form-row:not(:last-child){padding-bottom:0px;}.elementor-3118 .elementor-element.elementor-element-05cdce8 .jet-form-row{margin-left:calc( -0px/2 );margin-right:calc( -0px/2 );}.elementor-3118 .elementor-element.elementor-element-05cdce8 .jet-form-col{padding-left:calc( 0px/2 );padding-right:calc( 0px/2 );align-items:center;}.elementor-3118 .elementor-element.elementor-element-05cdce8 .jet-form__label{font-size:12px;}.elementor-3118 .elementor-element.elementor-element-05cdce8 .jet-form__field:not(.checkradio-field):not(.range-field){font-size:14px;padding:6px 6px 6px 6px;max-width:100%;width:100%;flex:0 1 100%;}.elementor-3118 .elementor-element.elementor-element-05cdce8 .jet-form__submit{padding:8px 8px 8px 8px;margin:12px 0px 0px 0px;}}/* Start custom CSS for jet-engine-booking-form, class: .elementor-element-05cdce8 */@media (max-width: 1024px){
+
+  /* 3 עמודות: שדה + שדה + כפתור (33-33-33) */
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit{
+    display: grid !important;
+    grid-template-columns: 1fr 1fr 1fr !important;
+    gap: 12px !important;
+    align-items: start !important;
+  }
+
+  /* כל עמודה תהיה "בלוק" רגיל ותאפשר סידור פנימי */
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit > .jet-form-col{
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    float: none !important;
+  }
+
+  /* בתוך כל עמודה: לייבל למעלה, שדה מתחת, ברוחב מלא */
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit > .jet-form-col.jet-form-field-container{
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 6px !important;
+  }
+
+  /* הלייבל תמיד בשורה נפרדת (לא לצד) */
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit .jet-form__label{
+    display: block !important;
+    width: 100% !important;
+    margin: 0 !important;
+  }
+
+  /* האינפוטים 100% */
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit input#arrival,
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit input#numdays,
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit input.jet-form__field{
+    width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  /* ✅ הכפתור בתוך העמודה השלישית (33%) */
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit > .jet-form-col.field-type-submit{
+    grid-column: 3 / 4 !important;
+    grid-row: auto !important;
+    justify-self: stretch !important;
+    align-self: end !important;
+  }
+
+  /* הכפתור עצמו */
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit .field-type-submit button,
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit .field-type-submit input[type="submit"],
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit .field-type-submit a{
+    width: 100% !important;
+    display: block !important;
+    margin-top: 0px !important;
+  }
+}
+
+@media (max-width: 767px){
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit .field-type-submit button,
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit .field-type-submit input[type="submit"],
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit .field-type-submit a{
+    font-size: 14px;
+    margin-top: 0px;
+  }
+}
+
+.elementor-3118 .elementor-element.elementor-element-05cdce8 .jet-form-messages-wrap {
+    display:none;
+}
+
+/* ===== iPhone/Android: keep 33-33-33 but make it stable ===== */
+@media (max-width: 767px){
+
+  /* נשאר 3 עמודות, אבל עם הגדרות “אנטי-שבירה” */
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit{
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important; /* חשוב ל-iOS */
+    gap: 8px !important;
+    align-items: end !important;
+  }
+
+  /* חשוב: לאפשר כיווץ אמיתי של כל עמודה */
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit > .jet-form-col{
+    min-width: 0 !important;
+  }
+
+  /* לייבלים – קטנים ולא “דוחפים” */
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit .jet-form__label{
+    font-size: 11px !important;
+    line-height: 1.1 !important;
+    margin-bottom: 4px !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+  }
+
+  /* אחידות מלאה לשדות באייפון (מונע appearance מוזר) */
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit input#arrival,
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit input#numdays,
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit input.jet-form__field{
+    width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+
+    -webkit-appearance: none !important;
+    appearance: none !important;
+
+    font-size: 16px !important;  /* מונע zoom באייפון */
+    line-height: 1.2 !important;
+
+    height: 42px !important;
+    min-height: 42px !important;
+    padding: 8px 10px !important;
+
+    border-radius: 10px !important;
+  }
+
+  /* הכפתור – אותו גובה, טקסט נכנס ב-33% */
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit .field-type-submit button,
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit .field-type-submit input[type="submit"],
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit .field-type-submit a{
+    width: 100% !important;
+    height: 42px !important;
+    min-height: 42px !important;
+
+    font-size: 12px !important;
+    line-height: 1.1 !important;
+    padding: 8px 8px !important;
+
+    white-space: normal !important; /* מאפשר שבירת שורה */
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+  }
+
+  /* אם יש אייקון וואטסאפ שמגדיל את הכפתור – להקטין אותו */
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit .field-type-submit svg,
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit .field-type-submit i{
+    width: 16px !important;
+    height: 16px !important;
+  }
+}
+
+
+
+
+/* ===== 12.7.2026 v6: עמודת תאריך ממלאת + dd/mm/yyyy בתוך הריבוע ===== */
+/* הסתרת לילות + כיתוב כפתור יחיד (כל הרוחבים) */
+.elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-col.numcss{display:none !important;}
+.elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form button.jet-form__submit{font-weight:800 !important;}
+.elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form button.jet-form__submit > div > div:last-child{font-size:0 !important;}
+.elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form button.jet-form__submit > div > div:last-child::after{content:"בדקו זמינות ומחיר — בדקה";font-size:16px !important;font-weight:800 !important;line-height:1.2 !important;white-space:normal !important;}
+/* דסקטופ בלבד (>1024px): איזון flex */
+@media (min-width:1025px){
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit .jet-form-col.datecss{flex:0 0 auto !important;width:34% !important;max-width:40% !important;}
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit .jet-form-col.submitcss{flex:1 1 auto !important;width:auto !important;max-width:none !important;}
+}
+/* מובייל/טאבלט (<=1024px): grid 2 עמודות, עמודות ממלאות את המסלול */
+@media (max-width:1024px){
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit > .jet-form-col.field-type-select{display:none !important;}
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit{grid-template-columns:52% minmax(0,1fr) !important;gap:8px !important;align-items:end !important;}
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit > .jet-form-col.datecss{width:auto !important;max-width:none !important;min-width:0 !important;flex:unset !important;}
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit > .jet-form-col.field-type-submit{grid-area:auto / 2 / auto / 3 !important;grid-column:2 / 3 !important;width:auto !important;max-width:none !important;place-self:end stretch !important;}
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form button.jet-form__submit > div > div:last-child::after{font-size:17px !important;}
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit .field-type-submit button{height:58px !important;min-height:58px !important;}
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit .jet-form-col.datecss > input#arrival,
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit input#arrival{width:100% !important;max-width:100% !important;min-width:0 !important;height:58px !important;min-height:58px !important;color:#222 !important;font-size:16px !important;box-sizing:border-box !important;}
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit .jet-form-col.datecss{position:relative !important;}
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit .jet-form-col.datecss::after{content:"dd/mm/yyyy";position:absolute;bottom:0;right:0;left:0;height:58px;display:flex;align-items:center;justify-content:flex-start;padding:0 14px;color:#8a8a8a;font-size:16px;white-space:nowrap;pointer-events:none;z-index:3;}
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit .jet-form-col.datecss:has(input#arrival:valid)::after,
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit .jet-form-col.datecss:has(input#arrival:focus-within)::after{content:"" !important;display:none !important;}
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit input#arrival:invalid::-webkit-datetime-edit{color:transparent !important;}
+  .elementor-3118 .elementor-element.elementor-element-05cdce8 form.jet-form .jet-form-row.jet-form-row--submit input#arrival:valid::-webkit-datetime-edit{color:#222 !important;}
+}/* End custom CSS */

@@ -1,0 +1,60 @@
+.elementor-2213 .elementor-element.elementor-element-57d3f64{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--gap:0px 0px;--row-gap:0px;--column-gap:0px;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-widget-testimonial-carousel .elementor-testimonial__text{color:var( --e-global-color-text );font-family:var( --e-global-typography-text-font-family ), Heebo;font-weight:var( --e-global-typography-text-font-weight );}.elementor-widget-testimonial-carousel .elementor-testimonial__name{color:var( --e-global-color-text );font-family:var( --e-global-typography-primary-font-family ), Heebo;font-weight:var( --e-global-typography-primary-font-weight );}.elementor-widget-testimonial-carousel .elementor-testimonial__title{color:var( --e-global-color-primary );font-family:var( --e-global-typography-secondary-font-family ), Heebo;font-weight:var( --e-global-typography-secondary-font-weight );}.elementor-2213 .elementor-element.elementor-element-fc4b90e .swiper-pagination-bullet-active, .elementor-2213 .elementor-element.elementor-element-fc4b90e .swiper-pagination-progressbar-fill{background-color:#FFFFFF;}.elementor-2213 .elementor-element.elementor-element-fc4b90e .swiper-pagination-fraction{color:#FFFFFF;}.elementor-2213 .elementor-element.elementor-element-fc4b90e .elementor-main-swiper .swiper-slide{background-color:#FFFFFF;border-radius:10px;padding:30px 30px 30px 30px;}.elementor-2213 .elementor-element.elementor-element-fc4b90e .elementor-swiper-button{font-size:20px;color:#18435400;}.elementor-2213 .elementor-element.elementor-element-fc4b90e .elementor-swiper-button svg{fill:#18435400;}.elementor-2213 .elementor-element.elementor-element-fc4b90e .swiper-pagination-bullet:not(.swiper-pagination-bullet-active){background-color:#FFFFFF78;opacity:1;}.elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_inline .elementor-testimonial__footer,
+					.elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_stacked .elementor-testimonial__footer{margin-top:0px;}.elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_above .elementor-testimonial__footer{margin-bottom:0px;}.elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_left .elementor-testimonial__footer{padding-right:0px;}.elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_right .elementor-testimonial__footer{padding-left:0px;}.elementor-2213 .elementor-element.elementor-element-fc4b90e .elementor-testimonial__text{color:var( --e-global-color-text );font-size:17px;font-weight:300;font-style:normal;}.elementor-2213 .elementor-element.elementor-element-fc4b90e .elementor-testimonial__name{color:var( --e-global-color-accent );font-size:20px;font-weight:600;font-style:normal;}.elementor-2213 .elementor-element.elementor-element-fc4b90e .elementor-testimonial__title{color:var( --e-global-color-text );font-size:16px;font-weight:400;font-style:normal;}.elementor-2213 .elementor-element.elementor-element-fc4b90e .elementor-testimonial__image img{width:250px;height:250px;border-radius:10px;}.elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_left .elementor-testimonial__content:after,
+					 .elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_right .elementor-testimonial__content:after{top:calc( 20px + (250px / 2) - 8px );}body:not(.rtl) .elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_stacked:not(.elementor-testimonial--align-center):not(.elementor-testimonial--align-right) .elementor-testimonial__content:after,
+					 body:not(.rtl) .elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_inline:not(.elementor-testimonial--align-center):not(.elementor-testimonial--align-right) .elementor-testimonial__content:after,
+					 .elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_stacked.elementor-testimonial--align-left .elementor-testimonial__content:after,
+					 .elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_inline.elementor-testimonial--align-left .elementor-testimonial__content:after{left:calc( 20px + (250px / 2) - 8px );right:auto;}body.rtl .elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_stacked:not(.elementor-testimonial--align-center):not(.elementor-testimonial--align-left) .elementor-testimonial__content:after,
+					 body.rtl .elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_inline:not(.elementor-testimonial--align-center):not(.elementor-testimonial--align-left) .elementor-testimonial__content:after,
+					 .elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_stacked.elementor-testimonial--align-right .elementor-testimonial__content:after,
+					 .elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_inline.elementor-testimonial--align-right .elementor-testimonial__content:after{right:calc( 20px + (250px / 2) - 8px );left:auto;}body:not(.rtl) .elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_above:not(.elementor-testimonial--align-center):not(.elementor-testimonial--align-right) .elementor-testimonial__content:after,
+					 .elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_above.elementor-testimonial--align-left .elementor-testimonial__content:after{left:calc( 20px + (250px / 2) - 8px );right:auto;}body.rtl .elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_above:not(.elementor-testimonial--align-center):not(.elementor-testimonial--align-left) .elementor-testimonial__content:after,
+					 .elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_above.elementor-testimonial--align-right .elementor-testimonial__content:after{right:calc( 20px + (250px / 2) - 8px );left:auto;}body.rtl .elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_inline.elementor-testimonial--align-left .elementor-testimonial__image + cite,
+					 body.rtl .elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_above.elementor-testimonial--align-left .elementor-testimonial__image + cite,
+					 body:not(.rtl) .elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_inline .elementor-testimonial__image + cite,
+					 body:not(.rtl) .elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_above .elementor-testimonial__image + cite{margin-left:0px;margin-right:0;}body:not(.rtl) .elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_inline.elementor-testimonial--align-right .elementor-testimonial__image + cite,
+					 body:not(.rtl) .elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_above.elementor-testimonial--align-right .elementor-testimonial__image + cite,
+					 body.rtl .elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_inline .elementor-testimonial__image + cite,
+					 body.rtl .elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_above .elementor-testimonial__image + cite{margin-right:0px;margin-left:0;}.elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_stacked .elementor-testimonial__image + cite,
+					 .elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_left .elementor-testimonial__image + cite,
+					 .elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-testimonial--layout-image_right .elementor-testimonial__image + cite{margin-top:0px;}@media(max-width:767px){.elementor-2213 .elementor-element.elementor-element-fc4b90e.elementor-arrows-yes .elementor-main-swiper{width:calc( 98% - 40px );}.elementor-2213 .elementor-element.elementor-element-fc4b90e .elementor-main-swiper{width:98%;}.elementor-2213 .elementor-element.elementor-element-fc4b90e .elementor-testimonial__text{font-size:15px;}}/* Start custom CSS for testimonial-carousel, class: .elementor-element-fc4b90e */@media (min-width:1024px) {
+
+.elementor-2213 .elementor-element.elementor-element-fc4b90e .elementor-testimonial__text {
+    min-height: 110px;
+}
+
+.elementor-2213 .elementor-element.elementor-element-fc4b90e .swiper-slide-next {
+    opacity: 1 !important;
+    transition: 0.3s all;
+    transform: scale(1) !important;
+}
+
+.elementor-2213 .elementor-element.elementor-element-fc4b90e .swiper-slide {
+    transform: scale(0.7);
+    opacity: 0.4;
+    transition: 0.3s all;
+}
+}
+
+.elementor-testimonial__image img {
+    width: 100% !important;
+    object-fit: cover;
+}
+
+.elementor-testimonial__content:before {
+    content: url("https://rambam-fun.co.il/wp-content/uploads/2025/12/review-header-1.png");
+    display: block;
+    transform: scale(0.7); /* קטן יותר — תשנה לפי הצורך */
+    height: 80px;
+    margin-right: -80px;
+    margin-top: -20px;
+}
+
+
+@media (max-width:765px) {
+    .elementor-testimonial__content:before {
+    transform: scale(0.3);
+    height: 80px;
+    margin-right: -100px;
+    margin-top: -15px;
+}
+}/* End custom CSS */
