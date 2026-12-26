@@ -912,10 +912,17 @@ button, .elementor-button {
 				<div data-rocket-location-hash="3b1beef66e1090a08930273a810119ad" data-elementor-type="wp-page" data-elementor-id="1806" class="elementor elementor-1806" data-elementor-post-type="page">
 				<style>
 @import url('https://fonts.googleapis.com/css2?family=Assistant:wght@400;700&family=Rubik:wght@700;800&display=swap');
-#rbhero{position:relative;isolation:isolate;overflow:hidden;background:#0d1a14;color:#fff;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:220px clamp(20px,5vw,80px) 140px;direction:rtl;text-align:right;font:400 18px/1.5 Assistant,sans-serif}
+html,body,.elementor-1806{overflow-x:clip!important;overflow-y:visible!important}
+#rbwrap{position:relative;isolation:isolate;background:#0d1a14}
+#rbwrap .rbbg{position:sticky;top:0;height:100vh;height:100lvh;margin-bottom:-100vh;margin-bottom:-100lvh;overflow:hidden;z-index:-1}
+#rbwrap .elementor-element-a9b9e1a,#rbwrap .elementor-element-90b47cc,#rbwrap .elementor-element-5badc10{background:none!important}
+#rbwrap .elementor-element-90b47cc::before,#rbwrap .elementor-element-5badc10::before,#rbwrap .elementor-element-a9b9e1a::before{background:none!important}
+#rbwrap .elementor-element-90b47cc,#rbwrap .elementor-element-5badc10{background:rgba(9,22,15,.3)!important;border:1px solid rgba(255,255,255,.28)}
+#rbwrap .elementor-element-90b47cc .elementor-heading-title,#rbwrap .elementor-element-5badc10 .elementor-heading-title,#rbwrap .elementor-icon-list-text{text-shadow:0 1px 4px rgba(8,18,30,.7),0 2px 20px rgba(8,18,30,.5)}
+#rbhero{position:relative;overflow:hidden;color:#fff;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:220px clamp(20px,5vw,80px) 140px;direction:rtl;text-align:right;font:400 18px/1.5 Assistant,sans-serif}
 #rbhero *{box-sizing:border-box}
-#rbhero video,#rbhero .shade{position:absolute;inset:0;width:100%!important;height:100%!important;object-fit:cover;z-index:-1;max-width:none!important}
-#rbhero .shade{background:linear-gradient(to top,rgba(9,22,15,.82),rgba(9,22,15,.28) 55%,rgba(9,22,15,.72))}
+#rbwrap .rbbg video,#rbwrap .shade{position:absolute;inset:0;width:100%!important;height:100%!important;object-fit:cover;z-index:-1;max-width:none!important}
+#rbwrap .shade{background:linear-gradient(to top,rgba(9,22,15,.82),rgba(9,22,15,.28) 55%,rgba(9,22,15,.72))}
 #rbhero .eye{display:flex;align-items:center;gap:12px;font-weight:700;margin:0 0 18px;color:#fff}
 #rbhero .eye::before{content:"";width:11px;height:11px;border-radius:50%;background:#f26f57}
 #rbhero .ttl{margin:0;font-family:Rubik,sans-serif;font-weight:800;letter-spacing:-.02em;color:#fff;text-shadow:0 1px 3px rgba(8,18,30,.5),0 2px 22px rgba(8,18,30,.5)}
@@ -933,14 +940,14 @@ header.elementor-location-header,[data-elementor-type=header]{position:absolute!
 #rbhero button{position:absolute;bottom:130px;left:16px;background:rgba(9,20,14,.75);color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:99px;font:500 14px Assistant,sans-serif;padding:9px 16px;cursor:pointer}
 @media(max-width:700px){#rbhero .word{display:block;min-height:1.1em}}
 </style>
+<div id="rbwrap"><div class="rbbg"><video data-mute-toggle-processed="true" src="nahal2.mp4" poster="nahal.jpg" autoplay muted loop playsinline aria-hidden="true"></video><div class="shade"></div></div>
 <section id="rbhero" aria-label="פתיחה">
-<video data-mute-toggle-processed="true" src="nahal2.mp4" poster="nahal.jpg" autoplay muted loop playsinline aria-hidden="true"></video><div class="shade"></div>
 <p class="eye">ברוכים הבאים לבית ברחוב הרמב״ם</p>
 <div class="ttl" role="heading" aria-level="2" aria-label="תנשמו. כאן כל המשפחה ביחד."><span class="big">תנשמו<b>.</b></span><span class="rest">כאן כל המשפחה <span class="word hold" aria-hidden="true">ביחד.</span></span></div>
 <p class="sub">נחל עין זהב זורם ליד הבית. הילדים כבר רצו לראות אותו.</p>
 <button type="button">עצירת הסרטון</button>
 </section>
-<script>(function(){var h=document.getElementById('rbhero'),v=h.querySelector('video'),b=h.querySelector('button'),w=h.querySelector('.word'),W=['ביחד.','בבריכה.','ליד הנחל.','סביב השולחן.'],at=0,n=W[0].length,er=false;
+<script>(function(){var h=document.getElementById('rbhero'),v=document.querySelector('#rbwrap video'),b=h.querySelector('button'),w=h.querySelector('.word'),W=['ביחד.','בבריכה.','ליד הנחל.','סביב השולחן.'],at=0,n=W[0].length,er=false;
 b.onclick=function(){v.dataset.stop?v.pause():v.play()};v.onplay=v.onpause=function(){b.textContent=v.paused?'הפעלת הסרטון':'עצירת הסרטון'};
 function go(){if(!v.dataset.stop&&v.paused&&!document.hidden){v.muted=true;var p=v.play();p&&p.catch(function(){})}}
 b.addEventListener('click',function(){if(v.paused)delete v.dataset.stop;else v.dataset.stop=1},true);
@@ -1040,6 +1047,7 @@ setTimeout(step,1700)})();</script>
 								</div>
 				</div>
 				</div>
+</div><!-- /rbwrap -->
 		<div data-rocket-location-hash="9a4b7e6941e342c50324eca88ec7359b" class="elementor-element elementor-element-9509739 e-con-full e-flex e-con e-parent" data-id="9509739" data-element_type="container" data-e-type="container">
 		<div data-rocket-location-hash="e5099eb1d0dcf5fff0a3fd6b5ec54a17" class="elementor-element elementor-element-4cdb6d9 e-con-full e-flex e-con e-child" data-id="4cdb6d9" data-element_type="container" data-e-type="container">
 		<div class="elementor-element elementor-element-1c7c102 e-con-full e-flex e-con e-child" data-id="1c7c102" data-element_type="container" data-e-type="container">
