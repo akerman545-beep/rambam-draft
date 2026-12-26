@@ -964,8 +964,8 @@ b.addEventListener('click',function(){if(v.paused)delete v.dataset.stop;else v.d
 if(matchMedia('(prefers-reduced-motion:reduce)').matches){v.autoplay=false;v.dataset.stop=1;v.pause();return}
 ['canplay','pause'].forEach(function(e){v.addEventListener(e,function(){setTimeout(go,150)})});document.addEventListener('visibilitychange',go);addEventListener('load',go);go();
 function step(){if(v.paused&&n===W[at].length)return setTimeout(step,400);if(n===W[at].length)er=true;if(er){n--;if(n<=0){er=false;at=(at+1)%W.length}}else n++;
-w.textContent=W[at].slice(0,Math.max(n,0));var full=!er&&n===W[at].length;w.classList.toggle('hold',full);setTimeout(step,full?2200:n<=0?320:er?55:110)}
-setTimeout(step,1700)})();</script>
+w.textContent=W[at].slice(0,Math.max(n,0));var full=!er&&n===W[at].length;w.classList.toggle('hold',full);setTimeout(step,full?1000:n<=0?150:er?30:65)}
+setTimeout(step,900)})();</script>
 <div data-rocket-location-hash="ccc96ab159f3eb0c8c50a03133a93cc3" class="elementor-element elementor-element-a9b9e1a e-con-full e-flex e-con e-parent" data-id="a9b9e1a" data-element_type="container" data-e-type="container">
 		<div class="elementor-element elementor-element-90b47cc e-con-full e-flex e-con e-child" data-id="90b47cc" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
 				<div class="elementor-element elementor-element-59e82b8 elementor-widget elementor-widget-heading" data-id="59e82b8" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
