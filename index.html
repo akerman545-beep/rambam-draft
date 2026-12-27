@@ -959,6 +959,7 @@ header.elementor-location-header,[data-elementor-type=header]{position:absolute!
 </section>
 <script>(function(){var h=document.getElementById('rbhero'),v=document.querySelector('#rbwrap video'),b=h.querySelector('button'),w=h.querySelector('.word'),W=['ביחד.','בבריכה.','ליד הנחל.','סביב השולחן.'],at=0,n=W[0].length,er=false;
 b.onclick=function(){v.dataset.stop?v.pause():v.play()};v.onplay=v.onpause=function(){b.textContent=v.paused?'הפעלת הסרטון':'עצירת הסרטון'};
+v.defaultPlaybackRate=v.playbackRate=1.3;v.addEventListener('playing',function(){v.playbackRate=1.3});
 function go(){if(!v.dataset.stop&&v.paused&&!document.hidden){v.muted=true;var p=v.play();p&&p.catch(function(){})}}
 b.addEventListener('click',function(){if(v.paused)delete v.dataset.stop;else v.dataset.stop=1},true);
 if(matchMedia('(prefers-reduced-motion:reduce)').matches){v.autoplay=false;v.dataset.stop=1;v.pause();return}
